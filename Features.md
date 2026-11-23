@@ -1,7 +1,3 @@
-
-## `Features.md`
-
-```markdown
 # 功能介绍
 
 PodSpace 面向小团队，强调轻量、易用和低维护成本。
